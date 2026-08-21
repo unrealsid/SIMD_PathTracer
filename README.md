@@ -12,9 +12,8 @@ Two executables come out of the build. Both use the SIMD (SSE, 4-wide) tracer
 
 # Performance Benchmarks
 
-These benchmarks were tested only for rendering against the Raytracing in One Weekend book.
-The original code of Raytracing in One Weekend was modified to write the colors to an array in memory rather than directly to a text file like the original 
-source material. The performance benchmarks are computed against the console version of the code.
+Benchmarks were tested for rendering against a modified version of the Raytracing in One Weekend book source code.
+I added basic timing code to test execution time and the colors are written to an array in memory rather than directly to a text file.
 
 ## Development Scene
 
@@ -26,7 +25,7 @@ source material. The performance benchmarks are computed against the console ver
 
 
 ## Comparison Benchmarks Between Scalar and Vector Code
-These benchmarks were run only for the development scene at different window sizes. 
+These benchmarks were run only for the development scene at different window sizes for the console renderer. 
 
 ![alt text](references/chart.png)
 
@@ -36,9 +35,9 @@ These benchmarks were run only for the development scene at different window siz
 
 ## Building
 
-vcpkg is required. Clone and place it under the repository folder root  at `vcpkg/`. 
+Vcpkg is required. Clone and place it under the repository folder root at `vcpkg/`. 
 It runs in **classic mode** there is no `vcpkg.json` manifest, so packages are installed once by hand rather than
-restored automatically at configure time. `glm` is the only real dependency I've used.
+restored automatically at configure time. And `glm` is the only real dependency I've used.
 
 ### Packages
 
